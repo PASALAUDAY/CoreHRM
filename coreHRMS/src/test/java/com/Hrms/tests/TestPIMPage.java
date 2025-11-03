@@ -16,7 +16,7 @@ import com.Hrms.utils.TestNGUtility;
 public class TestPIMPage extends BasePage {
 
 	// ----------------Page class objects Implementations---------
-
+    System.out.println("welcome to Github");
 	LoginPage loginPage = new LoginPage();
 
 	PIMPage pimPage = new PIMPage();
