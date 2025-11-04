@@ -16,7 +16,7 @@ import com.Hrms.utils.TestNGUtility;
 public class TestPIMPage extends BasePage {
 
 	// ----------------Page class objects Implementations---------
-
+  
 	LoginPage loginPage = new LoginPage();
 
 	PIMPage pimPage = new PIMPage();
@@ -33,6 +33,8 @@ public class TestPIMPage extends BasePage {
 
 		// Assert that the welcome message contains "Welcome selenium"
 		TestNGUtility.assertTrue(CommonUtils.getElementText(loginPage.getWelcomePage()), "Welcome selenium");
+		System.out.println("welcome to Github");
+		System.out.println("welcome to Github");
 
 		// Move the mouse to the PIM (Personnel Information Management) element
 		CommonUtils.moveToElement(PIMPage.getPim());
@@ -41,7 +43,7 @@ public class TestPIMPage extends BasePage {
 
 		CommonUtils.hardWait(8);
 
-		// Switch to the iframe where the employee form is located
+		// Switch to the frame where the employee form is located
 		CommonUtils.switchToFrame(PIMPage.getFrame());
 
 		// Enter the first name "Sai" into the first name field
