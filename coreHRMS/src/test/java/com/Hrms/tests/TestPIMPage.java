@@ -34,6 +34,7 @@ public class TestPIMPage extends BasePage {
 		// Assert that the welcome message contains "Welcome selenium"
 		TestNGUtility.assertTrue(CommonUtils.getElementText(loginPage.getWelcomePage()), "Welcome selenium");
 		System.out.println("welcome to Github");
+		System.out.println("welcome to Github");
 
 		// Move the mouse to the PIM (Personnel Information Management) element
 		CommonUtils.moveToElement(PIMPage.getPim());
